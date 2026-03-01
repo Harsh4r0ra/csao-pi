@@ -1,0 +1,104 @@
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+.installed.cfg
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+MANIFEST
+
+# ── Virtual Environments ──────────────────────────────────────────
+venv/
+env/
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ── Jupyter / IPython ─────────────────────────────────────────────
+.ipynb_checkpoints
+*.ipynb
+
+# ── PyTorch / ML ─────────────────────────────────────────────────
+*.pt
+*.pth
+*.ckpt
+*.bin
+data/mkg_weights.pt
+data/nar_weights.pt
+data/trajectory_weights.pt
+runs/
+wandb/
+mlruns/
+
+# ── Data (large files — real datasets) ───────────────────────────
+data/recipe1m/
+data/flavordb/
+*.json.gz
+*.tar.gz
+*.zip
+
+# ── Environment variables / Secrets ──────────────────────────────
+.env
+.env.*
+*.pem
+*.key
+secrets.yaml
+
+# ── pytest / coverage ────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+
+# ── mypy / type checkers ──────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytype/
+
+# ── IDEs ──────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Node / Frontend ───────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+*.local
+
+# ── Build / OS ───────────────────────────────────────────────────
+*.log
+*.pid
+*.seed
+*.pid.lock
+dist/
+out/
+.cache/
+
+# ── Antigravity / AI tools ───────────────────────────────────────
+.gemini/
+.agents/
